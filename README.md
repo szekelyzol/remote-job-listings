@@ -10,6 +10,7 @@ I've *curated* the list on `2026-07-12`. This means I checked whether:
 | **Website** | **Notes** |
 |---|---|
 | [Himalayas.app](https://himalayas.app/jobs) | Mostly US-based remote only. |
+| [HiringCafe](https://hiringcafe.com/) | Collects postings directly from company careers pages. |
 | [We Work Remotely](https://weworkremotely.com/remote-jobs/search) | Well maintained and has LinkedIn integration. |
 | [PostHog's Cool tech jobs](https://posthog.com/cool-tech-jobs) | Hand-picked by the PostHog team. It's cool, but not always up-to-date as old postings are not removed. ⚠️|
 | [Cord](https://cord.co/jobs) | Mostly UK-only, with a weird chat feature, but has nice filters.  |
