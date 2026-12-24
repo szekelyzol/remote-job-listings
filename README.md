@@ -21,3 +21,4 @@ I've *curated* the list on `2026-07-12`. This means I checked whether:
 | [Working Nomads](https://www.workingnomads.com/jobs) | Updated frequently. |
 | [Hacker News Hiring](https://hnhiring.com/locations/remote)  | Lists remote jobs from [Hacker News' job postings](https://news.ycombinator.com/jobs). |
 | [Welcome to the Jungle](https://www.welcometothejungle.com/en)  | Mainly EU jobs, mostly for France. |
+| [DeveloperJobs.io](https://developerjobs.io/) | Dedicated software engineering and developer job board with remote/hybrid filters, advertised salary ranges, and quarterly hiring reports. |
